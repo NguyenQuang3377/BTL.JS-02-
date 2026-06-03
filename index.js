@@ -1,5 +1,3 @@
-
-
 const STORAGE_KEY = "drinkdb-gui-state-v1";
 
 const initialData = {
